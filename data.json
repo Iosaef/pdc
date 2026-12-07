@@ -5,6 +5,7 @@
       "title": "Competition A",
       "participants": [
         {
+          "slot": 1,
           "name": "Eoin Morris",
           "pool1": null,
           "sets1": null,
@@ -14,10 +15,10 @@
           "sets3": null,
           "pool4": null,
           "sets4": null,
-          "9 Darters": 0,
           "points": 0
         },
         {
+          "slot": 2,
           "name": "Gerry Tolster",
           "pool1": null,
           "sets1": null,
@@ -27,10 +28,10 @@
           "sets3": null,
           "pool4": null,
           "sets4": null,
-          "9 Darters": 0,
           "points": 0
         },
         {
+          "slot": 3,
           "name": "Stephen Ryan",
           "pool1": null,
           "sets1": null,
@@ -40,10 +41,10 @@
           "sets3": null,
           "pool4": null,
           "sets4": null,
-          "9 Darters": 0,
           "points": 0
         },
         {
+          "slot": 4,
           "name": "Liam Byrne",
           "pool1": null,
           "sets1": null,
@@ -53,10 +54,10 @@
           "sets3": null,
           "pool4": null,
           "sets4": null,
-          "9 Darters": 0,
           "points": 0
         },
         {
+          "slot": 5,
           "name": "Fionnuala Tolster",
           "pool1": null,
           "sets1": null,
@@ -66,10 +67,10 @@
           "sets3": null,
           "pool4": null,
           "sets4": null,
-          "9 Darters": 0,
           "points": 0
         },
         {
+          "slot": 6,
           "name": "Barra Tolster",
           "pool1": null,
           "sets1": null,
@@ -79,10 +80,10 @@
           "sets3": null,
           "pool4": null,
           "sets4": null,
-          "9 Darters": 0,
           "points": 0
         },
         {
+          "slot": 7,
           "name": "Joseph Tolster",
           "pool1": null,
           "sets1": null,
@@ -92,10 +93,10 @@
           "sets3": null,
           "pool4": null,
           "sets4": null,
-          "9 Darters": 0,
           "points": 0
         },
         {
+          "slot": 8,
           "name": "Helen Summerville",
           "pool1": null,
           "sets1": null,
@@ -105,10 +106,10 @@
           "sets3": null,
           "pool4": null,
           "sets4": null,
-          "9 Darters": 0,
           "points": 0
         },
         {
+          "slot": 9,
           "name": "John Carney",
           "pool1": null,
           "sets1": null,
@@ -118,10 +119,10 @@
           "sets3": null,
           "pool4": null,
           "sets4": null,
-          "9 Darters": 0,
           "points": 0
         },
         {
+          "slot": 10,
           "name": "Dean Carney",
           "pool1": null,
           "sets1": null,
@@ -131,20 +132,6 @@
           "sets3": null,
           "pool4": null,
           "sets4": null,
-          "9 Darters": 0,
-          "points": 0
-        },
-        {
-          "name": "Johny",
-          "pool1": null,
-          "sets1": null,
-          "pool2": null,
-          "sets2": null,
-          "pool3": null,
-          "sets3": null,
-          "pool4": null,
-          "sets4": null,
-          "9 Darters": 0,
           "points": 0
         }
       ]
