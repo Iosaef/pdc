@@ -1,20 +1,24 @@
-DARTS YODECK LEADERBOARD - ALL COLUMNS
-=====================================
-This edition shows all 11 COMP PICKS columns (Slot, Name, Pool 1, Sets, Pool 2, Sets, Pool 3, Sets, Pool 4, Sets, Points) plus a dynamically calculated Rank. Each competition is separate; all named participants are shown, sorted by Points descending. Equal scores are ordered alphabetically.
+WORLD DARTS CHAMPIONSHIP - GITHUB PAGES / YODECK
+Updated from the latest uploaded workbook: COMP PICKS.
 
-DEPLOY TO GITHUB PAGES
-1. Create a GitHub repository and upload index.html and data.json.
-2. In Settings > Pages, select Deploy from a branch, main / (root), and Save.
-3. Wait for the HTTPS URL and add it to Yodeck as a Web Page item.
+FILES TO UPLOAD (extract ZIP first): index.html, data.json, README.txt
 
-DEPLOY TO RENDER
-1. Create a GitHub repository with index.html and data.json.
-2. In Render, New > Static Site; connect repository; set publish directory to . (root), and deploy.
-3. Add the resulting HTTPS URL to Yodeck as a Web Page item.
+LEAGUES
+Competition A: rows 5-20. Competition B: rows 27-42.
+All columns: Slot, Name, Pool 1, Sets, Pool 2, Sets, Pool 3, Sets, Pool 4, Sets, Points.
+Only named participants are displayed. Points is column K. Each league is sorted independently by Points descending, with alphabetical tie-breaks.
 
-AUTOMATIC UPDATES
-The webpage polls data.json every 30 minutes, but the snapshot will NOT change until data.json is overwritten by a scheduled integration. Configure Power Automate to run every 30 minutes, read two Excel tables from the OneDrive workbook (COMP PICKS A4:L20 and A26:L42), exclude blank Name rows, produce JSON matching the bundled example, and commit/replace data.json through GitHub's API with securely stored credentials. Both GitHub Pages and Render can deploy from the same repository. For reliable updates, consider the delay between committing and deployment. Do not place tokens in client-side HTML.
+GITHUB PAGES
+1. Create/open your public GitHub repository, e.g. darts-leaderboard.
+2. Add file > Upload files: index.html, data.json, README.txt. Commit to main.
+3. Settings > Pages > Source: Deploy from a branch > main > /(root) > Save.
+4. Wait for the HTTPS Pages URL, then open it in a browser and add it to Yodeck as a Web Page.
 
-WARNING: The workbook's Points is column K. The workbook also contains broken #REF! formulas in column L (outside the visible tables). Verify scoring formulas and cached values before treating rankings as final.
+REFRESH AND ONEDRIVE
+The web page fetches data.json every 30 minutes without a full page reload. This ZIP is a snapshot: scores will NOT automatically follow OneDrive edits until an automation updates data.json on GitHub. Configure Power Automate or another authenticated integration to read the COMP PICKS data and commit updated data.json. Keep access tokens out of HTML and JSON.
 
-For a wide display, use a 1920x1080 or higher Yodeck layout. The table can scroll horizontally on narrow screens; choose a suitably large resolution to display all columns.
+DATA INTEGRITY
+The workbook has some formula issues (including #REF! in the Points formulas). The webapp uses Excel's cached displayed values, not recalculated formulas. Check and repair workbook scoring before relying on rankings. The snapshot currently has zero Points for all named participants.
+
+PRIVACY
+GitHub Pages and the JSON data are public. Upload only information you are comfortable publishing.
