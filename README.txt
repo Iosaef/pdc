@@ -1,24 +1,25 @@
-DARTS LEADERBOARD + EXCEL-TO-JSON CONVERTER
-==========================================
-Deploy: extract this ZIP, then upload index.html, converter.html, data.json and README.txt to the ROOT of your GitHub Pages repository (main branch).
+WORLD DARTS CHAMPIONSHIP - UPDATED GITHUB PAGES & CONVERTER
+===========================================================
+LATEST WORKBOOK: World_Darts_Championship.xlsx
+SHEET: COMP PICKS
 
-Your public leaderboard: https://YOUR-USERNAME.github.io/darts-leaderboard/
-Your converter: https://YOUR-USERNAME.github.io/darts-leaderboard/converter.html
+Columns (A:K): Name, Pool 1, Sets 1, Pool 2, Sets 2, Pool 3, Sets 22, Pool 4, Sets 4, 9 Darters, Points.
+The Slot column is REMOVED. The website adds a calculated Rank column. Points (K) determines sorting independently in each competition.
+Competition A header row 4; participants rows 5-20. Competition B header row 26; participants rows 27-42.
+Only named participants are published. All 11 Excel columns are shown in the leaderboard, including 9 Darters.
 
-TO UPDATE SCORES
-1. Edit the workbook in Personal OneDrive. Ensure formulas have calculated and SAVE it, then DOWNLOAD the latest .xlsx file.
-2. Open converter.html in a browser with internet access. Select the .xlsx file.
-3. Check the two participant counts and preview. Click Download data.json.
-4. Open your GitHub repository, Add file > Upload files, and upload data.json. Commit the replacement to main.
-5. GitHub Pages deploys the updated JSON. The Yodeck leaderboard checks data.json every 30 minutes.
+DEPLOY TO GITHUB PAGES
+1. Extract the ZIP and upload index.html, converter.html, data.json and README.txt to the ROOT of your GitHub Pages repository.
+2. Commit the changes to main. GitHub Pages republishes automatically.
+3. Your leaderboard: https://YOUR-USERNAME.github.io/darts-leaderboard/
+4. Your converter: https://YOUR-USERNAME.github.io/darts-leaderboard/converter.html
 
-LAYOUT
-Sheet COMP PICKS, Competition A: A4:K20 (participants rows 5-20); Competition B: A26:K42 (participants rows 27-42).
-Columns: Slot, Name, Pool 1, Sets, Pool 2, Sets, Pool 3, Sets, Pool 4, Sets, Points.
-Only named participants are included. Both leagues remain separate. Points is K and controls ranking.
+HOW TO UPDATE SCORES
+1. Save/download the latest .xlsx workbook from Personal OneDrive after Excel recalculates formulas.
+2. Open converter.html, select the workbook, review the counts and preview, and download data.json.
+3. Upload/replace data.json in the GitHub repository, then commit.
+4. After GitHub Pages deploys, the Yodeck leaderboard checks for new JSON every 30 minutes.
 
-IMPORTANT
-- Converter runs in your browser and does not send the workbook to a server. It loads the SheetJS JavaScript library from cdn.sheetjs.com, so the converter needs internet access.
-- The converter reads saved/cached Excel formula values. It cannot calculate formulas. Reopen and save workbook in Excel before exporting if Points formulas changed.
-- Do not publish sensitive participant details: GitHub Pages and data.json are publicly accessible.
-- No automatic OneDrive sync is configured. Manual JSON upload is required after every workbook update.
+No Power Automate licence required. The browser converter uses the SheetJS Excel-reading library from its CDN and needs internet access. It reads cached formula values and does not calculate Excel formulas itself. No workbook content is uploaded to a converter backend. The resulting JSON is public on GitHub Pages.
+
+NOTE: The Competition B Points formulas in the supplied workbook contain broken #REF! references. Repair them in Excel before using Competition B scores.
