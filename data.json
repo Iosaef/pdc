@@ -1,44 +1,44 @@
 {
-  "updatedAt": "2026-12-07T20:11:25.937Z",
+  "updatedAt": "2026-12-07T20:23:17.027Z",
   "leagues": [
     {
       "title": "Competition A",
       "participants": [
         {
           "name": "Eoin Morris",
-          "pool1": "Gerwyn Price",
+          "pool1": null,
           "sets1": 0,
-          "pool2": "Jermaine Wattimena",
+          "pool2": null,
           "sets2": 0,
-          "pool3": "Karel Sedláček",
+          "pool3": null,
           "sets3": 0,
-          "pool4": "Connor Scutt",
+          "pool4": null,
           "sets4": 0,
           "nineDarters": 0,
           "points": 0
         },
         {
           "name": "Gerry Tolster",
-          "pool1": "Luke Littler",
-          "sets1": 9,
-          "pool2": "Luke Woodhouse",
-          "sets2": 3,
-          "pool3": "Sebastian Bialecki",
+          "pool1": null,
+          "sets1": 0,
+          "pool2": null,
+          "sets2": 0,
+          "pool3": null,
           "sets3": 0,
-          "pool4": "Alan Soutar",
+          "pool4": null,
           "sets4": 0,
           "nineDarters": 0,
-          "points": 12
+          "points": 0
         },
         {
           "name": "Stephen Ryan",
-          "pool1": "Michael van Gerwen",
+          "pool1": null,
           "sets1": 0,
-          "pool2": "Dirk van Duijvenbode",
+          "pool2": null,
           "sets2": 0,
-          "pool3": "Michael Smith",
+          "pool3": null,
           "sets3": 0,
-          "pool4": "Connor Scutt",
+          "pool4": null,
           "sets4": 0,
           "nineDarters": 0,
           "points": 0
