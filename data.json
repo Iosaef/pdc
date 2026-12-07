@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T20:00:14.651Z",
+  "updatedAt": "2026-12-07T20:11:25.937Z",
   "leagues": [
     {
       "title": "Competition A",
@@ -36,9 +36,9 @@
           "sets1": 0,
           "pool2": "Dirk van Duijvenbode",
           "sets2": 0,
-          "pool3": null,
+          "pool3": "Michael Smith",
           "sets3": 0,
-          "pool4": null,
+          "pool4": "Connor Scutt",
           "sets4": 0,
           "nineDarters": 0,
           "points": 0
