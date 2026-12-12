@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T20:02:43.052Z",
+  "updatedAt": "2026-12-12T10:57:47.906Z",
   "leagues": [
     {
       "title": "Competition A",
@@ -156,9 +156,9 @@
           "pool3": "Justin Hood",
           "sets3": 0,
           "pool4": "Max Hopp",
-          "sets4": 0,
+          "sets4": 1,
           "nineDarters": 0,
-          "points": 0
+          "points": 1
         },
         {
           "name": "Jennie McDonald",
@@ -191,18 +191,18 @@
           "pool1": "Gian van Veen",
           "sets1": 0,
           "pool2": "Joe Cullen",
-          "sets2": 0,
+          "sets2": 2,
           "pool3": "Jeffrey de Graaf",
-          "sets3": 0,
+          "sets3": 3,
           "pool4": "Madars Razma",
           "sets4": 0,
           "nineDarters": 0,
-          "points": 0
+          "points": 5
         },
         {
           "name": "Niamh O'Reilly",
           "pool1": "Luke Littler",
-          "sets1": 0,
+          "sets1": 3,
           "pool2": "Dirk van Duijvenbode",
           "sets2": 0,
           "pool3": "Dave Chisnall",
@@ -210,7 +210,7 @@
           "pool4": "Bradley Brooks",
           "sets4": 0,
           "nineDarters": 0,
-          "points": 0
+          "points": 3
         }
       ]
     },
