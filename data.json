@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T19:42:14.884Z",
+  "updatedAt": "2026-12-13T21:12:28.581Z",
   "leagues": [
     {
       "title": "Competition A",
@@ -39,9 +39,9 @@
           "pool3": "Sebastian Bialecki",
           "sets3": 0,
           "pool4": "Lukas Wenig",
-          "sets4": 0,
+          "sets4": 3,
           "nineDarters": 0,
-          "points": 0
+          "points": 3
         },
         {
           "name": "Liam Byrne",
