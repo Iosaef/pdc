@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T21:12:28.581Z",
+  "updatedAt": "2026-12-13T22:29:34.316Z",
   "leagues": [
     {
       "title": "Competition A",
@@ -165,13 +165,13 @@
           "pool1": "James Wade",
           "sets1": 0,
           "pool2": "Gary Anderson",
-          "sets2": 0,
+          "sets2": 3,
           "pool3": "Brendan Dolan",
           "sets3": 0,
           "pool4": "Raymond van Barneveld",
           "sets4": 0,
           "nineDarters": 0,
-          "points": 0
+          "points": 3
         },
         {
           "name": "Liam Joyce",
@@ -189,7 +189,7 @@
         {
           "name": "Paul O'Reilly",
           "pool1": "Gian van Veen",
-          "sets1": 0,
+          "sets1": 3,
           "pool2": "Joe Cullen",
           "sets2": 2,
           "pool3": "Jeffrey de Graaf",
@@ -197,7 +197,7 @@
           "pool4": "Madars Razma",
           "sets4": 0,
           "nineDarters": 0,
-          "points": 5
+          "points": 8
         },
         {
           "name": "Niamh O'Reilly",
