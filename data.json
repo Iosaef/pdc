@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T10:57:47.906Z",
+  "updatedAt": "2026-12-13T10:10:55.535Z",
   "leagues": [
     {
       "title": "Competition A",
@@ -24,11 +24,11 @@
           "pool2": "Kevin Doets",
           "sets2": 0,
           "pool3": "Gabriel Clemens",
-          "sets3": 0,
+          "sets3": 1,
           "pool4": "Mensur Suljovic",
           "sets4": 0,
           "nineDarters": 0,
-          "points": 0
+          "points": 1
         },
         {
           "name": "Stephen Ryan",
@@ -65,9 +65,9 @@
           "pool3": "Michael Smith",
           "sets3": 0,
           "pool4": "Maik Kuivenhoven",
-          "sets4": 0,
+          "sets4": 1,
           "nineDarters": 0,
-          "points": 0
+          "points": 1
         },
         {
           "name": "Barra Tolster",
@@ -85,7 +85,7 @@
         {
           "name": "Joseph Tolster",
           "pool1": "Wessel Nijman",
-          "sets1": 0,
+          "sets1": 1,
           "pool2": "Andrew Gilding",
           "sets2": 0,
           "pool3": "Peter Wright",
@@ -93,7 +93,7 @@
           "pool4": "Cristo Reyes",
           "sets4": 0,
           "nineDarters": 0,
-          "points": 0
+          "points": 1
         },
         {
           "name": "Helen Summerville",
@@ -104,9 +104,9 @@
           "pool3": "Karel Sedláček",
           "sets3": 0,
           "pool4": "Scott Williams",
-          "sets4": 0,
+          "sets4": 3,
           "nineDarters": 0,
-          "points": 0
+          "points": 3
         },
         {
           "name": "John Carney",
@@ -178,13 +178,13 @@
           "pool1": "Jonny Clayton",
           "sets1": 0,
           "pool2": "Niels Zonneveld",
-          "sets2": 0,
+          "sets2": 3,
           "pool3": "Callan Rydz",
-          "sets3": 0,
+          "sets3": 3,
           "pool4": "Ritchie Edhouse",
           "sets4": 0,
           "nineDarters": 0,
-          "points": 0
+          "points": 6
         },
         {
           "name": "Paul O'Reilly",
