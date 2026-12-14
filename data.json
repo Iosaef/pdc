@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T22:27:18.617Z",
+  "updatedAt": "2026-12-14T22:44:13.678Z",
   "leagues": [
     {
       "title": "Competition A",
@@ -63,11 +63,11 @@
           "pool2": "Niko Springer",
           "sets2": 0,
           "pool3": "Michael Smith",
-          "sets3": 0,
+          "sets3": 3,
           "pool4": "Maik Kuivenhoven",
           "sets4": 1,
           "nineDarters": 0,
-          "points": 1
+          "points": 4
         },
         {
           "name": "Barra Tolster",
