@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T22:44:13.678Z",
+  "updatedAt": "2026-12-15T19:24:56.865Z",
   "leagues": [
     {
       "title": "Competition A",
@@ -52,9 +52,9 @@
           "pool3": "Mike De Decker",
           "sets3": 0,
           "pool4": "Alan Soutar",
-          "sets4": 0,
+          "sets4": 3,
           "nineDarters": 0,
-          "points": 0
+          "points": 3
         },
         {
           "name": "Fionnuala Tolster",
@@ -113,13 +113,13 @@
           "pool1": "Danny Noppert",
           "sets1": 0,
           "pool2": "Daryl Gurney",
-          "sets2": 0,
+          "sets2": 3,
           "pool3": "Kim Huybrechts",
           "sets3": 0,
           "pool4": "Richard Veenstra",
           "sets4": 0,
           "nineDarters": 0,
-          "points": 0
+          "points": 3
         },
         {
           "name": "Dean Carney",
@@ -154,11 +154,11 @@
           "pool2": "Rob Cross",
           "sets2": 3,
           "pool3": "Justin Hood",
-          "sets3": 0,
+          "sets3": 2,
           "pool4": "Max Hopp",
           "sets4": 1,
           "nineDarters": 0,
-          "points": 4
+          "points": 6
         },
         {
           "name": "Jennie McDonald",
