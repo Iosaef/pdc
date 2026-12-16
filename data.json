@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T19:24:56.865Z",
+  "updatedAt": "2026-12-16T00:02:21.102Z",
   "leagues": [
     {
       "title": "Competition A",
@@ -48,13 +48,13 @@
           "pool1": "Michael van Gerwen",
           "sets1": 0,
           "pool2": "Damon Heta",
-          "sets2": 0,
+          "sets2": 1,
           "pool3": "Mike De Decker",
           "sets3": 0,
           "pool4": "Alan Soutar",
           "sets4": 3,
           "nineDarters": 0,
-          "points": 3
+          "points": 4
         },
         {
           "name": "Fionnuala Tolster",
@@ -65,9 +65,9 @@
           "pool3": "Michael Smith",
           "sets3": 3,
           "pool4": "Maik Kuivenhoven",
-          "sets4": 1,
+          "sets4": 0,
           "nineDarters": 0,
-          "points": 4
+          "points": 3
         },
         {
           "name": "Barra Tolster",
