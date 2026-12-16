@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T00:02:21.102Z",
+  "updatedAt": "2026-12-16T15:26:05.386Z",
   "leagues": [
     {
       "title": "Competition A",
@@ -130,9 +130,9 @@
           "pool3": "Mickey Mansell",
           "sets3": 0,
           "pool4": "Rob Owen",
-          "sets4": 0,
+          "sets4": 3,
           "nineDarters": 0,
-          "points": 0
+          "points": 3
         },
         {
           "name": "Molly Carney",
