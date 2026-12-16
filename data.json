@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T15:26:05.386Z",
+  "updatedAt": "2026-12-16T18:44:13.564Z",
   "leagues": [
     {
       "title": "Competition A",
@@ -22,13 +22,13 @@
           "pool1": "Danny Noppert",
           "sets1": 0,
           "pool2": "Kevin Doets",
-          "sets2": 0,
+          "sets2": 3,
           "pool3": "Gabriel Clemens",
           "sets3": 1,
           "pool4": "Mensur Suljovic",
           "sets4": 0,
           "nineDarters": 0,
-          "points": 1
+          "points": 4
         },
         {
           "name": "Stevie Ryan",
