@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T23:03:12.065Z",
+  "updatedAt": "2026-12-17T16:45:06.874Z",
   "leagues": [
     {
       "title": "Competition A",
@@ -26,14 +26,14 @@
           "pool3": "Gabriel Clemens",
           "sets3": 1,
           "pool4": "Mensur Suljovic",
-          "sets4": 0,
+          "sets4": 3,
           "nineDarters": 0,
-          "points": 4
+          "points": 7
         },
         {
           "name": "Stevie Ryan",
           "pool1": "Stephen Bunting",
-          "sets1": 0,
+          "sets1": 3,
           "pool2": "Cameron Menzies",
           "sets2": 0,
           "pool3": "Sebastian Bialecki",
@@ -41,7 +41,7 @@
           "pool4": "Lukas Wenig",
           "sets4": 3,
           "nineDarters": 0,
-          "points": 3
+          "points": 6
         },
         {
           "name": "Liam Byrne",
@@ -182,9 +182,9 @@
           "pool3": "Callan Rydz",
           "sets3": 3,
           "pool4": "Ritchie Edhouse",
-          "sets4": 0,
+          "sets4": 2,
           "nineDarters": 0,
-          "points": 6
+          "points": 8
         },
         {
           "name": "Paul O'Reilly",
@@ -204,13 +204,13 @@
           "pool1": "Luke Littler",
           "sets1": 3,
           "pool2": "Dirk van Duijvenbode",
-          "sets2": 0,
+          "sets2": 2,
           "pool3": "Dave Chisnall",
           "sets3": 0,
           "pool4": "Bradley Brooks",
           "sets4": 0,
           "nineDarters": 0,
-          "points": 3
+          "points": 5
         }
       ]
     },
