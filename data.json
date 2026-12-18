@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T21:06:29.961Z",
+  "updatedAt": "2026-12-18T22:57:59.292Z",
   "leagues": [
     {
       "title": "Competition A",
@@ -46,7 +46,7 @@
         {
           "name": "Liam Byrne",
           "pool1": "Michael van Gerwen",
-          "sets1": 0,
+          "sets1": 3,
           "pool2": "Damon Heta",
           "sets2": 1,
           "pool3": "Mike De Decker",
@@ -54,7 +54,7 @@
           "pool4": "Alan Soutar",
           "sets4": 3,
           "nineDarters": 0,
-          "points": 4
+          "points": 7
         },
         {
           "name": "Fionnuala Tolster",
@@ -139,13 +139,13 @@
           "pool1": "Josh Rock",
           "sets1": 0,
           "pool2": "William O'Connor",
-          "sets2": 0,
+          "sets2": 3,
           "pool3": "James Hurrell",
           "sets3": 0,
           "pool4": "Connor Scutt",
           "sets4": 2,
           "nineDarters": 0,
-          "points": 2
+          "points": 5
         },
         {
           "name": "Stephen Coleman",
