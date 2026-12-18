@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T23:27:23.876Z",
+  "updatedAt": "2026-12-18T18:17:19.123Z",
   "leagues": [
     {
       "title": "Competition A",
@@ -9,13 +9,13 @@
           "pool1": "Ross Smith",
           "sets1": 2,
           "pool2": "Ryan Joyce",
-          "sets2": 0,
+          "sets2": 1,
           "pool3": "Ricky Evans",
           "sets3": 3,
           "pool4": "Keane Barry",
           "sets4": 0,
           "nineDarters": 0,
-          "points": 5
+          "points": 6
         },
         {
           "name": "Gerry Tolster",
@@ -72,7 +72,7 @@
         {
           "name": "Barra Tolster",
           "pool1": "Martin Schindler",
-          "sets1": 0,
+          "sets1": 2,
           "pool2": "Jermaine Wattimena",
           "sets2": 3,
           "pool3": "Ricardo Pietreczko",
@@ -80,7 +80,7 @@
           "pool4": "Ian White",
           "sets4": 3,
           "nineDarters": 0,
-          "points": 6
+          "points": 8
         },
         {
           "name": "Joseph Tolster",
