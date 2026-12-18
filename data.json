@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T18:17:19.123Z",
+  "updatedAt": "2026-12-18T21:06:29.961Z",
   "leagues": [
     {
       "title": "Competition A",
@@ -13,9 +13,9 @@
           "pool3": "Ricky Evans",
           "sets3": 3,
           "pool4": "Keane Barry",
-          "sets4": 0,
+          "sets4": 2,
           "nineDarters": 0,
-          "points": 6
+          "points": 8
         },
         {
           "name": "Gerry Tolster",
