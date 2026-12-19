@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T22:57:59.292Z",
+  "updatedAt": "2026-12-19T08:31:06.553Z",
   "leagues": [
     {
       "title": "Competition A",
@@ -110,8 +110,8 @@
         },
         {
           "name": "John Carney",
-          "pool1": "Danny Noppert",
-          "sets1": 0,
+          "pool1": "Ryan Searle",
+          "sets1": 1,
           "pool2": "Daryl Gurney",
           "sets2": 3,
           "pool3": "Kim Huybrechts",
@@ -119,7 +119,7 @@
           "pool4": "Richard Veenstra",
           "sets4": 0,
           "nineDarters": 0,
-          "points": 3
+          "points": 4
         },
         {
           "name": "Dean Carney",
