@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T14:05:15.588Z",
+  "updatedAt": "2026-12-20T17:02:01.175Z",
   "leagues": [
     {
       "title": "Competition A",
@@ -87,13 +87,13 @@
           "pool1": "Wessel Nijman",
           "sets1": 1,
           "pool2": "Andrew Gilding",
-          "sets2": 3,
+          "sets2": 5,
           "pool3": "Peter Wright",
           "sets3": 0,
           "pool4": "Cristo Reyes",
           "sets4": 0,
           "nineDarters": 0,
-          "points": 4
+          "points": 6
         },
         {
           "name": "Helen Summerville",
@@ -104,9 +104,9 @@
           "pool3": "Karel Sedláček",
           "sets3": 3,
           "pool4": "Scott Williams",
-          "sets4": 3,
+          "sets4": 6,
           "nineDarters": 0,
-          "points": 9
+          "points": 12
         },
         {
           "name": "John Carney",
