@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T09:19:05.827Z",
+  "updatedAt": "2026-12-20T14:05:15.588Z",
   "leagues": [
     {
       "title": "Competition A",
@@ -59,7 +59,7 @@
         {
           "name": "Fionnuala Tolster",
           "pool1": "Nathan Aspinall",
-          "sets1": 3,
+          "sets1": 2,
           "pool2": "Niko Springer",
           "sets2": 1,
           "pool3": "Michael Smith",
@@ -67,7 +67,7 @@
           "pool4": "Maik Kuivenhoven",
           "sets4": 0,
           "nineDarters": 0,
-          "points": 7
+          "points": 6
         },
         {
           "name": "Barra Tolster",
@@ -126,13 +126,13 @@
           "pool1": "Gerwyn Price",
           "sets1": 0,
           "pool2": "Luke Woodhouse",
-          "sets2": 4,
+          "sets2": 2,
           "pool3": "Mickey Mansell",
           "sets3": 0,
           "pool4": "Rob Owen",
           "sets4": 3,
           "nineDarters": 0,
-          "points": 7
+          "points": 5
         },
         {
           "name": "Molly Carney",
