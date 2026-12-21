@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T16:54:00.712Z",
+  "updatedAt": "2026-12-21T20:12:00.094Z",
   "leagues": [
     {
       "title": "Competition A",
@@ -72,7 +72,7 @@
         {
           "name": "Barra Tolster",
           "pool1": "Martin Schindler",
-          "sets1": 2,
+          "sets1": 5,
           "pool2": "Jermaine Wattimena",
           "sets2": 6,
           "pool3": "Ricardo Pietreczko",
@@ -80,7 +80,7 @@
           "pool4": "Ian White",
           "sets4": 3,
           "nineDarters": 0,
-          "points": 14
+          "points": 17
         },
         {
           "name": "Joseph Tolster",
