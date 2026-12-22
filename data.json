@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T22:53:43.785Z",
+  "updatedAt": "2026-12-22T17:21:21.928Z",
   "leagues": [
     {
       "title": "Competition A",
@@ -113,13 +113,13 @@
           "pool1": "Ryan Searle",
           "sets1": 1,
           "pool2": "Daryl Gurney",
-          "sets2": 3,
+          "sets2": 4,
           "pool3": "Kim Huybrechts",
           "sets3": 0,
           "pool4": "Richard Veenstra",
           "sets4": 0,
           "nineDarters": 0,
-          "points": 4
+          "points": 5
         },
         {
           "name": "Dean Carney",
@@ -154,11 +154,11 @@
           "pool2": "Rob Cross",
           "sets2": 6,
           "pool3": "Justin Hood",
-          "sets3": 2,
+          "sets3": 4,
           "pool4": "Max Hopp",
           "sets4": 1,
           "nineDarters": 0,
-          "points": 15
+          "points": 17
         },
         {
           "name": "Jennie McDonald",
@@ -178,13 +178,13 @@
           "pool1": "Jonny Clayton",
           "sets1": 0,
           "pool2": "Niels Zonneveld",
-          "sets2": 3,
+          "sets2": 4,
           "pool3": "Callan Rydz",
           "sets3": 5,
           "pool4": "Ritchie Edhouse",
           "sets4": 3,
           "nineDarters": 0,
-          "points": 11
+          "points": 12
         },
         {
           "name": "Paul O'Reilly",
