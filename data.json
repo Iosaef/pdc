@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T00:48:52.005Z",
+  "updatedAt": "2026-12-23T17:04:34.212Z",
   "leagues": [
     {
       "title": "Competition A",
@@ -9,13 +9,13 @@
           "pool1": "Ross Smith",
           "sets1": 4,
           "pool2": "Ryan Joyce",
-          "sets2": 1,
+          "sets2": 4,
           "pool3": "Ricky Evans",
           "sets3": 3,
           "pool4": "Keane Barry",
           "sets4": 2,
           "nineDarters": 0,
-          "points": 10
+          "points": 13
         },
         {
           "name": "Gerry Tolster",
@@ -52,22 +52,22 @@
           "pool3": "Mike De Decker",
           "sets3": 0,
           "pool4": "Alan Soutar",
-          "sets4": 3,
+          "sets4": 4,
           "nineDarters": 0,
-          "points": 7
+          "points": 8
         },
         {
           "name": "Fionnuala Tolster",
           "pool1": "Nathan Aspinall",
           "sets1": 2,
           "pool2": "Niko Springer",
-          "sets2": 1,
+          "sets2": 3,
           "pool3": "Michael Smith",
           "sets3": 3,
           "pool4": "Maik Kuivenhoven",
           "sets4": 0,
           "nineDarters": 0,
-          "points": 6
+          "points": 8
         },
         {
           "name": "Barra Tolster",
