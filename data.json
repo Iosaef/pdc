@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T17:28:22.994Z",
+  "updatedAt": "2026-12-23T00:48:52.005Z",
   "leagues": [
     {
       "title": "Competition A",
@@ -7,7 +7,7 @@
         {
           "name": "Eoin Morris",
           "pool1": "Ross Smith",
-          "sets1": 2,
+          "sets1": 4,
           "pool2": "Ryan Joyce",
           "sets2": 1,
           "pool3": "Ricky Evans",
@@ -15,7 +15,7 @@
           "pool4": "Keane Barry",
           "sets4": 2,
           "nineDarters": 0,
-          "points": 8
+          "points": 10
         },
         {
           "name": "Gerry Tolster",
@@ -165,13 +165,13 @@
           "pool1": "James Wade",
           "sets1": 0,
           "pool2": "Gary Anderson",
-          "sets2": 3,
+          "sets2": 6,
           "pool3": "Brendan Dolan",
           "sets3": 0,
           "pool4": "Raymond van Barneveld",
-          "sets4": 2,
+          "sets4": 4,
           "nineDarters": 0,
-          "points": 5
+          "points": 10
         },
         {
           "name": "Liam Joyce",
@@ -189,7 +189,7 @@
         {
           "name": "Paul O'Reilly",
           "pool1": "Gian van Veen",
-          "sets1": 3,
+          "sets1": 6,
           "pool2": "Joe Cullen",
           "sets2": 2,
           "pool3": "Jeffrey de Graaf",
@@ -197,7 +197,7 @@
           "pool4": "Madars Razma",
           "sets4": 0,
           "nineDarters": 0,
-          "points": 8
+          "points": 11
         },
         {
           "name": "Niamh O'Reilly",
