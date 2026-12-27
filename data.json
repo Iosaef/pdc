@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T00:21:17.806Z",
+  "updatedAt": "2026-12-27T16:30:48.998Z",
   "leagues": [
     {
       "title": "Competition A",
@@ -74,13 +74,13 @@
           "pool1": "Martin Schindler",
           "sets1": 5,
           "pool2": "Jermaine Wattimena",
-          "sets2": 6,
+          "sets2": 8,
           "pool3": "Ricardo Pietreczko",
           "sets3": 3,
           "pool4": "Ian White",
           "sets4": 3,
           "nineDarters": 0,
-          "points": 17
+          "points": 19
         },
         {
           "name": "Joseph Tolster",
@@ -152,13 +152,13 @@
           "pool1": "Luke Humphries",
           "sets1": 6,
           "pool2": "Rob Cross",
-          "sets2": 6,
+          "sets2": 10,
           "pool3": "Justin Hood",
           "sets3": 4,
           "pool4": "Max Hopp",
           "sets4": 4,
           "nineDarters": 0,
-          "points": 20
+          "points": 24
         },
         {
           "name": "Jennie McDonald",
