@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T02:09:35.214Z",
+  "updatedAt": "2026-12-29T20:42:50.130Z",
   "leagues": [
     {
       "title": "Competition A",
@@ -9,13 +9,13 @@
           "pool1": "Ross Smith",
           "sets1": 7,
           "pool2": "Ryan Joyce",
-          "sets2": 4,
+          "sets2": 6,
           "pool3": "Ricky Evans",
           "sets3": 3,
           "pool4": "Keane Barry",
           "sets4": 2,
           "nineDarters": 0,
-          "points": 16
+          "points": 18
         },
         {
           "name": "Gerry Tolster",
@@ -33,7 +33,7 @@
         {
           "name": "Stevie Ryan",
           "pool1": "Stephen Bunting",
-          "sets1": 6,
+          "sets1": 9,
           "pool2": "Cameron Menzies",
           "sets2": 0,
           "pool3": "Sebastian Bialecki",
@@ -41,7 +41,7 @@
           "pool4": "Lukas Wenig",
           "sets4": 3,
           "nineDarters": 0,
-          "points": 9
+          "points": 12
         },
         {
           "name": "Liam Byrne",
@@ -206,11 +206,11 @@
           "pool2": "Dirk van Duijvenbode",
           "sets2": 2,
           "pool3": "Dave Chisnall",
-          "sets3": 5,
+          "sets3": 7,
           "pool4": "Bradley Brooks",
           "sets4": 1,
           "nineDarters": 0,
-          "points": 16
+          "points": 18
         }
       ]
     },
