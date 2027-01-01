@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T16:38:56.042Z",
+  "updatedAt": "2027-01-01T22:27:30.700Z",
   "leagues": [
     {
       "title": "Competition A",
@@ -150,7 +150,7 @@
         {
           "name": "Stephen Coleman",
           "pool1": "Luke Humphries",
-          "sets1": 13,
+          "sets1": 17,
           "pool2": "Rob Cross",
           "sets2": 12,
           "pool3": "Justin Hood",
@@ -158,7 +158,7 @@
           "pool4": "Max Hopp",
           "sets4": 4,
           "nineDarters": 0,
-          "points": 33
+          "points": 37
         },
         {
           "name": "Jennie McDonald",
@@ -202,7 +202,7 @@
         {
           "name": "Niamh O'Reilly",
           "pool1": "Luke Littler",
-          "sets1": 11,
+          "sets1": 13,
           "pool2": "Dirk van Duijvenbode",
           "sets2": 2,
           "pool3": "Dave Chisnall",
@@ -210,7 +210,7 @@
           "pool4": "Bradley Brooks",
           "sets4": 1,
           "nineDarters": 0,
-          "points": 21
+          "points": 23
         }
       ]
     },
