@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T23:58:18.560Z",
+  "updatedAt": "2027-01-01T16:38:56.042Z",
   "leagues": [
     {
       "title": "Competition A",
@@ -7,15 +7,15 @@
         {
           "name": "Eoin Morris",
           "pool1": "Ross Smith",
-          "sets1": 9,
+          "sets1": 12,
           "pool2": "Ryan Joyce",
-          "sets2": 7,
+          "sets2": 11,
           "pool3": "Ricky Evans",
           "sets3": 3,
           "pool4": "Keane Barry",
           "sets4": 2,
           "nineDarters": 0,
-          "points": 21
+          "points": 28
         },
         {
           "name": "Gerry Tolster",
